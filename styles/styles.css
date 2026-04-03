@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  color: antiquewhite;
+
+  background: linear-gradient(to bottom, #02010a, #04052e);
+}
+.nombre {
+  text-decoration: underline;
+  text-align: center;
+  font-family: garamond;
+  font-size: 40px;
+}
+.headerr {
+  font-size: 20px;
+  text-align: end;
+  margin-right: 20px;
+  margin: 5px;
+  padding: 10px;
+}
+.sobre-mi {
+  text-align: center;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  font-size: 23px;
+}
+.parrafo {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 12px;
+}
+.padre {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-top: 55px;
+}
+.hijo1 {
+  background-color: #2f3e46;
+  border-radius: 1px;
+  border-radius: 25px;
+}
+.hijo2 {
+  background-color: #140152;
+  border-radius: 1px;
+  border-radius: 25px;
+}
+.imagen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-top: 55px;
+  border-radius: 1px;
+}
+.top5 {
+  font-size: 25px;
+  font-family: monospace;
+  text-align: center;
+  justify-content: center;
+  text-decoration: line-through;
+}
+.lista {
+  list-style-type: square;
+  text-align: start;
+  font-size: 15px;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+h1,
+h2 {
+  color: #d8f3dc;
+}
+th {
+  background-color: blueviolet;
+}
+header {
+}

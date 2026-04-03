@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a2e, #0f0f1a, #050510);
+  color: white;
+}
+
+header {
+  text-align: center;
+  background: rgba(20, 20, 40, 0.8);
+  border-radius: 20px;
+}
+
+.nombre {
+  font-size: 45px;
+  color: #053536;
+  text-transform: uppercase;
+
+  margin-bottom: 10px;
+}
+
+hr {
+  margin-top: 10px;
+  box-shadow: 0 0 12px #0b5658;
+}
+marquee {
+  margin-top: 20px;
+  color: black;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 247, 255, 0.3);
+}
+.sobre-mi,
+.top5,
+#habilidad {
+  text-align: center;
+  font-size: 45px;
+  color: #3f053f;
+  text-shadow: 0 0 8px #044728;
+}
+
+.parrafo {
+  background: rgba(18, 18, 35, 0.85);
+  margin-top: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(27, 4, 66, 0.4);
+  text-align: center;
+  font-size: 15px;
+}
+
+.imagen {
+  margin-top: 55px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.imagen img {
+  width: 260px;
+  height: 260px;
+  border-radius: 20px;
+  border: 1px solid #5a0b5a;
+  box-shadow:
+    0 0 12px #520752,
+    0 0 25px rgba(255, 0, 255, 0.35);
+}
+
+.aviso {
+  text-align: center;
+  font-size: 15px;
+  color: #073031;
+}
+.padre {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.hijo1,
+.hijo2 {
+  margin-top: 25px;
+  background: rgba(15, 15, 30, 0.9);
+  border: 1px solid #0b3d3f;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 247, 255, 0.25);
+}
+.lista,
+.hijo2 ul {
+  padding-left: 25px;
+}
+
+table {
+  margin-top: 60px;
+  width: 90%;
+  background: rgba(15, 15, 30, 0.9);
+  box-shadow: 0 0 20px rgba(0, 247, 255, 0.25);
+}
+
+th,
+td {
+  text-align: center;
+}
+
+th {
+  background: linear-gradient(90deg, #011213, #0f0125);
+  color: white;
+}
